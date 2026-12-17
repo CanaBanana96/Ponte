@@ -1,0 +1,1617 @@
+[
+ {
+  "id": "C01",
+  "kind": "tier-scoped data",
+  "question": "how many reviews are there",
+  "scope": 3,
+  "passed": true,
+  "route": "data",
+  "why": "asks for a count, average, share or ranking",
+  "tier": {
+   "tab": 3,
+   "star": 3,
+   "source": "tab",
+   "applies": null,
+   "reviews": 8179,
+   "with_text": 3556
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "Reviews: 8,179.",
+  "takeaway": "8.2k reviews have 3★.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "value",
+    "passed": true,
+    "expected": "8179",
+    "actual": "[8179]"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C02",
+  "kind": "tier-scoped voice",
+  "question": "what do customers complain about?",
+  "scope": 3,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say",
+  "tier": {
+   "tab": 3,
+   "star": 3,
+   "source": "tab",
+   "applies": true,
+   "reviews": 8179,
+   "with_text": 3556
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "Customers complain about receiving damaged products [R3] and missing products [R2]. Some customers also express frustration with the delivery process, citing issues with the postal service [R4]. One customer mentions that a product arrived with a defect [R5].",
+  "takeaway": "In 3★ reviews, late or never arrived comes up most among the specific aspects: 18% of written reviews.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 3★",
+    "actual": "5 reviews; stars [3]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "3",
+    "actual": "3"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C03",
+  "kind": "insight (tab + sentiment)",
+  "question": "which category is highest in this tier and what is the negative sentiment among the category",
+  "scope": 3,
+  "passed": true,
+  "route": "insight",
+  "why": "asks for a ranking from the data and then what those customers write",
+  "tier": {
+   "tab": 3,
+   "star": 3,
+   "source": "tab",
+   "applies": true,
+   "reviews": 8179,
+   "with_text": 3556
+  },
+  "refused": null,
+  "link": {
+   "label": "bed_bath_table",
+   "dimension": "product_category",
+   "linked": true,
+   "candidates": 389,
+   "filters": {
+    "star": 3,
+    "category": "bed_bath_table"
+   },
+   "text": "Top category: bed_bath_table → searching 3★ reviews in that category (389 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 3★ reviews, bed_bath_table has the most reviews: 946. Next: health_beauty (686), furniture_decor (574). Share of written reviews whose words read as negative (text model) in bed_bath_table: 33.3%. 91 reviews with no recorded category left out. The  customer  in  MG  is  waiting  for  a  return  from  the  vendor  because  the  purchase  has  not  been  delivered  yet  [ R 1 ].  A  customer  in  SP  is  extremely  happy  with  the  purchase ,  which  arrived  before  the  expected  date ,  and  recommends  the  store  [ R 2 ].  The  customer  in  SP  is  still  waiting  to  receive  her  order  because  it  has  not  been  sent  yet ,  so  she  cannot  evaluate  the  store  [ R 3 ].  The  customer  in  SP  received  a  product  with  the  wrong  size  and  was  not  informed  about  the  size  during  the  purchase ,  which  is  a  fault  [ R 4 ].  The  customer  in  MG  is  confused  because  the  store  delivers  the  receipt  before  the  product ,  which  led  her  to  think  the  order  was  delivered  incorrectly  [ R 5 ].",
+  "takeaway": "bed_bath_table has the most 3★ reviews: 946.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "bed_bath_table 946",
+    "actual": "bed_bath_table 946"
+   },
+   {
+    "check": "negative_sentiment_share",
+    "passed": true,
+    "expected": "33.3",
+    "actual": "33.3"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 3★, category bed_bath_table",
+    "actual": "5 reviews; stars [3]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "3",
+    "actual": "3"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C04",
+  "kind": "insight (star named, no tab)",
+  "question": "which state has the most late 1-star reviews and what do they complain about?",
+  "scope": null,
+  "passed": true,
+  "route": "insight",
+  "why": "asks for a ranking from the data and then what those customers write",
+  "tier": {
+   "tab": null,
+   "star": 1,
+   "source": "question",
+   "applies": true,
+   "reviews": 11424,
+   "with_text": 8744
+  },
+  "refused": null,
+  "link": {
+   "label": "RJ",
+   "dimension": "state",
+   "linked": true,
+   "candidates": 586,
+   "filters": {
+    "star": 1,
+    "late": true,
+    "state": "RJ"
+   },
+   "text": "Top state: RJ → searching 1★ late-order reviews in that state (586 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 1★ reviews of late orders, RJ has the most reviews: 946. Next: SP (822), MG (268). The  customers  complain  about  poor  customer  service  [ R 1 ]  and  a  worsening  experience  [ R 2 ].  They  express  dissatisfaction  with  the  delivery  of  their  order ,  feeling  it 's  the  vendor 's  responsibility  [ R 4 ].  One  customer  is  very  diss atisfied  [ R 5 ].",
+  "takeaway": "RJ has the most 1★ reviews of late orders: 946.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "RJ 946",
+    "actual": "RJ 946"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 1★, late, state RJ",
+    "actual": "5 reviews; stars [1]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "1",
+    "actual": "1"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C05",
+  "kind": "insight (one clause)",
+  "question": "what do 1-star reviewers in the top complained category say?",
+  "scope": null,
+  "passed": true,
+  "route": "insight",
+  "why": "asks what customers write about the top row of a ranking, so the ranking is computed first",
+  "tier": {
+   "tab": null,
+   "star": 1,
+   "source": "question",
+   "applies": true,
+   "reviews": 11424,
+   "with_text": 8744
+  },
+  "refused": null,
+  "link": {
+   "label": "bed_bath_table",
+   "dimension": "product_category",
+   "linked": true,
+   "candidates": 844,
+   "filters": {
+    "star": 1,
+    "category": "bed_bath_table"
+   },
+   "text": "Top category: bed_bath_table → searching 1★ reviews in that category (844 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 1★ reviews, bed_bath_table has the most reviews: 1,201. Next: health_beauty (899), computers_accessories (851). Every review in the 1★ tier has the same score, so the ranking counts reviews instead of using the share of reviews with 1 or 2 stars. 237 reviews with no recorded category left out. The  customers  complain  about  the  product  quality ,  with  some  stating  that  the  product  received  was  of  a  lower  quality  than  advertised  [ R 1 ]  [ R 2 ]  [ R 4 ].  Some  customers  also  mention  that  the  product  received  was  different  from  the  one  described  in  the  advertisement  [ R 3 ].",
+  "takeaway": "bed_bath_table has the most 1★ reviews: 1.2k.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "bed_bath_table 1201",
+    "actual": "bed_bath_table 1201"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 1★, category bed_bath_table",
+    "actual": "5 reviews; stars [1]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "1",
+    "actual": "1"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C06",
+  "kind": "policy + data (SE-1.1 target)",
+  "question": "Does our first response time meet the SE-1.1 target for email?",
+  "scope": null,
+  "passed": true,
+  "route": "policy+data",
+  "why": "names clause SE-1.1 and asks for a number",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": {
+   "mapping": "SE-1.1",
+   "written_by": "code",
+   "met": 1,
+   "of": 3,
+   "text": "Clause SE-1.1 has a numeric target that maps to a warehouse measure, so code compares them"
+  },
+  "answer": "Median first response by channel and priority. Email, high priority: median first response 37.6 hours against a target of 8 hours, not met; 9.3% of first replies were within target. Email, low priority: median first response 37.6 hours against a target of 48 hours, met; 65.5% of first replies were within target. Email, normal priority: median first response 31.3 hours against a target of 24 hours, not met; 30.8% of first replies were within target. The median first response meets the handbook target in 1 of 3 channel and priority groups [SE-1.1]. Met: email low. The targets stored with the tickets are the same as the handbook table. The handbook sets a first-response target for each channel and priority [SE-1.1]: email high 8 hours, email low 48 hours, email normal 24 hours.",
+  "takeaway": "The median first response meets the handbook target in 1 of 3 channel and priority groups [SE-1.1]. Met: email low. The targets stored with the tickets are the same as the handbook table.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "policy+data",
+    "actual": "policy+data"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "expected": "3 rows: [('email', 'high', 37.6, 8.0), ('email', 'low', 37.6, 48.0), ('email', 'normal', 31.3, 24.0)]",
+    "actual": "3 rows: [('email', 'high', 37.6, 8.0), ('email', 'low', 37.6, 48.0), ('email', 'normal', 31.3, 24.0)]"
+   },
+   {
+    "check": "comparison",
+    "passed": true,
+    "expected": "in 1 of 3 channel and priority groups",
+    "actual": "found"
+   },
+   {
+    "check": "cites",
+    "passed": true,
+    "expected": "SE-1.1",
+    "actual": "SE-1.1"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C07",
+  "kind": "policy + data (DD-3.2 threshold)",
+  "question": "How many orders were late by more than the DD-3.2 threshold?",
+  "scope": null,
+  "passed": true,
+  "route": "policy+data",
+  "why": "names clause DD-3.2 and asks for a number",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": {
+   "mapping": "DD-3.2",
+   "written_by": "code",
+   "over": 2862,
+   "late": 6534,
+   "days": 8,
+   "text": "Clause DD-3.2 has a numeric target that maps to a warehouse measure, so code compares them"
+  },
+  "answer": "Late orders: 6,534. Of these, 2,862 arrived 8 or more calendar days after the promised date. 2,862 of 6,534 late orders (43.8%) reached the point where the customer may choose a full refund instead of waiting [DD-3.2]. The handbook lets a customer choose a full refund instead of waiting once an order is 8 or more calendar days late [DD-3.2].",
+  "takeaway": "2,862 of 6,534 late orders (43.8%) reached the point where the customer may choose a full refund instead of waiting [DD-3.2].",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "policy+data",
+    "actual": "policy+data"
+   },
+   {
+    "check": "value",
+    "passed": true,
+    "expected": "2862",
+    "actual": "[2862, 6534, 43.8]"
+   },
+   {
+    "check": "cites",
+    "passed": true,
+    "expected": "DD-3.2",
+    "actual": "DD-3.2"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C08",
+  "kind": "policy + data (no numeric target)",
+  "question": "What does the handbook say about late deliveries and how many late orders do we have in RJ?",
+  "scope": null,
+  "passed": true,
+  "route": "policy+data",
+  "why": "mentions a handbook rule or target and asks for a number",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": {
+   "mapping": null,
+   "written_by": "code",
+   "text": "No numeric target in the handbook maps to this measure, so the two halves are shown side by side"
+  },
+  "answer": "Orders delivered late: 1,495. The  handbook  states  that  an  order  is  considered  late  from  the  first  calendar  day  after  the  estimated  delivery  date  shown  at  checkout  [ DD - 1 . 1 ].  According  to  the  warehouse  result ,   1 , 495  orders  were  delivered  late ,  which  is  consistent  with  the  definition  of  a  late  delivery  [ DD - 1 . 1 ].",
+  "takeaway": null,
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "policy+data",
+    "actual": "policy+data"
+   },
+   {
+    "check": "value",
+    "passed": true,
+    "expected": "1495",
+    "actual": "[1495]"
+   },
+   {
+    "check": "cites",
+    "passed": true,
+    "expected": "DD-",
+    "actual": "DD-1.1"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C09",
+  "kind": "star in the question overrides the tab",
+  "question": "What do 2-star reviewers say about delivery?",
+  "scope": 3,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say; the question names 2★, overriding the 3★ tab; it names the delivery, so only the 947 indexed reviews that mention it are searched",
+  "tier": {
+   "tab": 3,
+   "star": 2,
+   "source": "question",
+   "applies": true,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "According to the evidence, 2-star reviewers mention that the delivery was slow [R1], [R3] and [R4]. One reviewer mentions that they are waiting for contact from the supplier to exchange the product, implying a delay in delivery [R2]. Another reviewer mentions that the delivery was slow, but in a positive light, saying that it was more agile than expected [R5].",
+  "takeaway": "In 2★ reviews, 46% of written reviews mention the delivery.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 2★",
+    "actual": "5 reviews; stars [2]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "2",
+    "actual": "2"
+   },
+   {
+    "check": "route reason",
+    "passed": true,
+    "expected": "overriding the 3★ tab",
+    "actual": "asks what customers say; the question names 2★, overriding the 3★ tab; it names the delivery, so only the 947 indexed reviews that mention it are searched"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "kind": "scope ignored for a tickets measure",
+  "question": "how many tickets are still open",
+  "scope": 3,
+  "passed": true,
+  "route": "data",
+  "why": "asks for a count, average, share or ranking",
+  "tier": {
+   "tab": 3,
+   "star": 3,
+   "source": "tab",
+   "applies": null,
+   "reviews": 8179,
+   "with_text": 3556
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "Tickets still open or in progress: 445. The 3★ tab was not applied: tickets still open or in progress is not measured on reviews, so this covers everything.",
+  "takeaway": null,
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "value",
+    "passed": true,
+    "expected": "445",
+    "actual": "[445]"
+   },
+   {
+    "check": "note",
+    "passed": true,
+    "expected": "3★ tab was not applied",
+    "actual": "found"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C11",
+  "kind": "insight (no 'and', follows the lowest row)",
+  "question": "top 3 categories what does the lowest ranking one say?",
+  "scope": 2,
+  "passed": true,
+  "route": "insight",
+  "why": "asks for a ranking from the data and then what those customers write",
+  "tier": {
+   "tab": 2,
+   "star": 2,
+   "source": "tab",
+   "applies": true,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": {
+   "label": "computers_accessories",
+   "dimension": "product_category",
+   "linked": true,
+   "candidates": 148,
+   "filters": {
+    "star": 2,
+    "category": "computers_accessories"
+   },
+   "text": "Category followed (lowest of the 3 listed): computers_accessories → searching 2★ reviews in that category (148 written reviews)",
+   "row": 3
+  },
+  "compare": null,
+  "answer": "Within 2★ reviews, bed_bath_table has the most reviews: 386. Next: furniture_decor (250), computers_accessories (227). The question asks about the lowest of the 3 listed: computers_accessories (227). 53 reviews with no recorded category left out. The  customers  complain  about  delayed  delivery  [ R 1 ],  incorrect  product  packaging  with  wrong  color  [ R 2 ],  missing  item  [ R 5 ],  and  still  waiting  for  delivery  [ R 4 ].",
+  "takeaway": "computers_accessories is the lowest of the categories listed: 227 2★ reviews.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "bed_bath_table 386",
+    "actual": "bed_bath_table 386"
+   },
+   {
+    "check": "row followed",
+    "passed": true,
+    "expected": "computers_accessories",
+    "actual": "computers_accessories"
+   },
+   {
+    "check": "no 'unknown' row",
+    "passed": true,
+    "expected": "absent",
+    "actual": "absent"
+   },
+   {
+    "check": "no rows_counted column",
+    "passed": true,
+    "expected": "absent",
+    "actual": "product_category, review_count"
+   },
+   {
+    "check": "takeaway names the row",
+    "passed": true,
+    "expected": "computers_accessories",
+    "actual": "computers_accessories is the lowest of the categories listed: 227 2★ reviews. computers_accessories is the lowest of the 3 categories listed: 227 2★ reviews, which is 7.2% of all 3,151 2★ reviews. Also listed: bed_bath_table (386, 12.3%), furniture_decor (250, 7.9%). computers_accessories has 6,702 reviews across all tiers; 3.4% of them are 2★, against 3.2% for all reviews, so 2★ reviews are about as common here as in the marketplace as a whole."
+   },
+   {
+    "check": "takeaway baseline",
+    "passed": true,
+    "expected": "3,151",
+    "actual": "found"
+   },
+   {
+    "check": "takeaway examples",
+    "passed": true,
+    "expected": "2 reviews, 2★, in computers_accessories",
+    "actual": "2 examples; stars [2]"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 2★, category computers_accessories",
+    "actual": "5 reviews; stars [2]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "2",
+    "actual": "2"
+   },
+   {
+    "check": "note",
+    "passed": true,
+    "expected": "with no recorded category left out",
+    "actual": "found"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C12",
+  "kind": "insight (comma, 'they' after a list)",
+  "question": "top 3 categories, what do they say",
+  "scope": 2,
+  "passed": true,
+  "route": "insight",
+  "why": "asks for a ranking from the data and then what those customers write",
+  "tier": {
+   "tab": 2,
+   "star": 2,
+   "source": "tab",
+   "applies": true,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": {
+   "label": "bed_bath_table",
+   "dimension": "product_category",
+   "linked": true,
+   "candidates": 254,
+   "filters": {
+    "star": 2,
+    "category": "bed_bath_table"
+   },
+   "text": "Top category: bed_bath_table → searching 2★ reviews in that category (254 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 2★ reviews, bed_bath_table has the most reviews: 386. Next: furniture_decor (250), computers_accessories (227). The question asks about all 3 rows. Ponte follows the top one only, bed_bath_table, so the reviews quoted stay about one group; ask about another by name or position. 53 reviews with no recorded category left out. The  customers  complain  about  not  receiving  a  refund  or  cancellation  response  [ R 1 ]  [ R 3 ].  A  customer  is  waiting  for  her  order  to  arrive ,  but  is  unhappy  with  the  experience  so  far  [ R 4 ].  A  customer  is  diss atisfied  with  the  website  and  is  trying  to  return  a  product ,  but  is  experiencing  technical  issues  [ R 5 ].",
+  "takeaway": "bed_bath_table has the most 2★ reviews: 386.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "bed_bath_table 386",
+    "actual": "bed_bath_table 386"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 2★, category bed_bath_table",
+    "actual": "5 reviews; stars [2]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "2",
+    "actual": "2"
+   },
+   {
+    "check": "note",
+    "passed": true,
+    "expected": "follows the top one only",
+    "actual": "found"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C13",
+  "kind": "insight (question mark, 'the first one')",
+  "question": "top categories? what do customers say about the first one",
+  "scope": 2,
+  "passed": true,
+  "route": "insight",
+  "why": "asks for a ranking from the data and then what those customers write",
+  "tier": {
+   "tab": 2,
+   "star": 2,
+   "source": "tab",
+   "applies": true,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": {
+   "label": "bed_bath_table",
+   "dimension": "product_category",
+   "linked": true,
+   "candidates": 254,
+   "filters": {
+    "star": 2,
+    "category": "bed_bath_table"
+   },
+   "text": "Top category: bed_bath_table → searching 2★ reviews in that category (254 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 2★ reviews, bed_bath_table has the most reviews: 386. Next: furniture_decor (250), computers_accessories (227). 53 reviews with no recorded category left out. The  customers  complain  about  not  receiving  their  products  [ R 1 ]  [ R 2 ]  [ R 3 ]  [ R 4 ].  They  also  express  frustration  with  the  late  delivery  [ R 5 ].",
+  "takeaway": "bed_bath_table has the most 2★ reviews: 386.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "bed_bath_table 386",
+    "actual": "bed_bath_table 386"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 2★, category bed_bath_table",
+    "actual": "5 reviews; stars [2]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "2",
+    "actual": "2"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C14",
+  "kind": "tier-scoped ranking, no measure named",
+  "question": "top 3 categories?",
+  "scope": 5,
+  "passed": true,
+  "route": "data",
+  "why": "uses 1 word(s) about numbers and 0 about policy",
+  "tier": {
+   "tab": 5,
+   "star": 5,
+   "source": "tab",
+   "applies": null,
+   "reviews": 57328,
+   "with_text": 20535
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "3 categories shown. Highest reviews: health_beauty at 5,429. Lowest: sports_leisure at 4,677. No measure was named, so this counts reviews in the 5★ tier. 783 reviews with no recorded category left out.",
+  "takeaway": "health_beauty has the most 5★ reviews: 5.4k.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "health_beauty 5429",
+    "actual": "health_beauty 5429"
+   },
+   {
+    "check": "no 'unknown' row",
+    "passed": true,
+    "expected": "absent",
+    "actual": "absent"
+   },
+   {
+    "check": "no rows_counted column",
+    "passed": true,
+    "expected": "absent",
+    "actual": "product_category, review_count"
+   },
+   {
+    "check": "takeaway names the row",
+    "passed": true,
+    "expected": "health_beauty",
+    "actual": "health_beauty has the most 5★ reviews: 5.4k. health_beauty has the most 5★ reviews: 5,429, which is 9.5% of all 57,328 5★ reviews. Next: bed_bath_table (5,025, 8.8%), sports_leisure (4,677, 8.2%). health_beauty has 8,826 reviews across all tiers; 61.5% of them are 5★, against 57.8% for all reviews, so 5★ reviews are about as common here as in the marketplace as a whole."
+   },
+   {
+    "check": "takeaway baseline",
+    "passed": true,
+    "expected": "57,328",
+    "actual": "found"
+   },
+   {
+    "check": "takeaway examples",
+    "passed": true,
+    "expected": "2 reviews, 5★, in health_beauty",
+    "actual": "2 examples; stars [5]"
+   },
+   {
+    "check": "note",
+    "passed": true,
+    "expected": "with no recorded category left out",
+    "actual": "found"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C15",
+  "kind": "no-category group kept when asked for",
+  "question": "how many reviews per product category, including unknown",
+  "scope": 2,
+  "passed": true,
+  "route": "data",
+  "why": "asks for a count, average, share or ranking",
+  "tier": {
+   "tab": 2,
+   "star": 2,
+   "source": "tab",
+   "applies": null,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "50 categories shown. Highest reviews: bed_bath_table at 386. Lowest: fashion_male_clothing at 3.",
+  "takeaway": "bed_bath_table has the most 2★ reviews: 386.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "'unknown' row kept",
+    "passed": true,
+    "expected": "present",
+    "actual": "present"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C16",
+  "kind": "tier-scoped sentiment ranking + takeaway",
+  "question": "What category has the most negative sentiment from this tier",
+  "scope": 2,
+  "passed": true,
+  "route": "data",
+  "why": "asks for the sentiment of the review text, which is a share computed from the data",
+  "tier": {
+   "tab": 2,
+   "star": 2,
+   "source": "tab",
+   "applies": null,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "21 categories shown. Highest share of written reviews whose words read as negative (text model): stationery at 77.8%. Lowest: bed_bath_table at 58.8%. Groups with fewer than 30 rows are left out so small samples do not top the list. 53 reviews with no recorded category left out.",
+  "takeaway": "In 2★ reviews, stationery reads the most negative: 78% of its written reviews.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "stationery 77.8",
+    "actual": "stationery 77.8"
+   },
+   {
+    "check": "no 'unknown' row",
+    "passed": true,
+    "expected": "absent",
+    "actual": "absent"
+   },
+   {
+    "check": "takeaway names the row",
+    "passed": true,
+    "expected": "stationery",
+    "actual": "In 2★ reviews, stationery reads the most negative: 78% of its written reviews. In 2★ reviews, stationery reads the most negative: 77.8% of its 36 written reviews, 10.8 points above the 2★ average of 67%. The 21 categories compared range from 58.8% (bed_bath_table) to 77.8% (stationery), a gap of 19.0 points, so in 2★ reviews the category makes a real difference to the tone. 36 written reviews is a small sample; treat the ranking near the top as rough. Across all tiers, 28.2% of written reviews read negative. A 2★ score with words that read negative means the text agrees with the score; the 22.2% of stationery reviews that do not read negative are mixed or mild."
+   },
+   {
+    "check": "takeaway baseline",
+    "passed": true,
+    "expected": "67.0%",
+    "actual": "found"
+   },
+   {
+    "check": "takeaway sample size",
+    "passed": true,
+    "expected": "36 written reviews",
+    "actual": "found"
+   },
+   {
+    "check": "takeaway examples",
+    "passed": true,
+    "expected": "2 reviews, 2★, in stationery",
+    "actual": "2 examples; stars [2]"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C17",
+  "kind": "aspect share by tier (product family)",
+  "question": "which product issues are most common?",
+  "scope": 1,
+  "passed": true,
+  "route": "data",
+  "why": "uses 1 word(s) about numbers and 0 about policy",
+  "tier": {
+   "tab": 1,
+   "star": 1,
+   "source": "tab",
+   "applies": null,
+   "reviews": 11424,
+   "with_text": 8744
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "7 aspects shown. Highest share of written reviews that mention each aspect of the product family: wrong item or not as described at 11.3%. Lowest: how well it works at 1.2%.",
+  "takeaway": "In 1★ reviews, wrong item or not as described comes up most among product aspects: 11% of written reviews mention it.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "not_as_described 11.3",
+    "actual": "not_as_described 11.3"
+   },
+   {
+    "check": "talk block product share",
+    "passed": true,
+    "expected": "25.9",
+    "actual": "25.9"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C18",
+  "kind": "aspect share by category",
+  "question": "share of 1-star reviews about defects by category",
+  "scope": null,
+  "passed": true,
+  "route": "data",
+  "why": "asks for a count, average, share or ranking",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "30 categories shown. Highest share of written reviews that mention defect, broken or not working: audio at 20%. Lowest: bed_bath_table at 1.5%. Reviews of orders with no recorded category are left out. Groups with fewer than 30 reviews are left out so small samples do not top the list.",
+  "takeaway": "In 1★ reviews, audio has the highest share of reviews that mention defect, broken or not working: 20% of its written reviews.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "audio 20.0",
+    "actual": "audio 20.0"
+   },
+   {
+    "check": "no 'unknown' row",
+    "passed": true,
+    "expected": "absent",
+    "actual": "absent"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C19",
+  "kind": "aspect-filtered voice question",
+  "question": "what do customers say about product quality?",
+  "scope": 4,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say; it names quality, material or finish, so only the 580 indexed reviews that mention it are searched",
+  "tier": {
+   "tab": 4,
+   "star": 4,
+   "source": "tab",
+   "applies": true,
+   "reviews": 19142,
+   "with_text": 5970
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "Customers give mixed reviews about product quality. Some customers, like [R1] and [R5], mention that the product quality is not satisfactory, using phrases like \"deixa a desejar\" (leaves much to be desired). On the other hand, customers like [R2], [R3], and [R4] express satisfaction with the product quality, using phrases like \"produto de qualidade\" (product of quality).",
+  "takeaway": "In 4★ reviews, 10% of written reviews mention quality, material or finish.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 4★",
+    "actual": "5 reviews; stars [4]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "4",
+    "actual": "4"
+   },
+   {
+    "check": "reviews mention the aspect",
+    "passed": true,
+    "expected": "5 mention quality_material",
+    "actual": "5 of 5"
+   },
+   {
+    "check": "talk block delivery share",
+    "passed": true,
+    "expected": "39.4",
+    "actual": "39.4"
+   },
+   {
+    "check": "route reason",
+    "passed": true,
+    "expected": "names quality",
+    "actual": "asks what customers say; it names quality, material or finish, so only the 580 indexed reviews that mention it are searched"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C20",
+  "kind": "insight following an aspect",
+  "question": "which product issue is most common and what do they say",
+  "scope": 1,
+  "passed": true,
+  "route": "insight",
+  "why": "asks which aspect of the reviews comes up most and then what those customers write",
+  "tier": {
+   "tab": 1,
+   "star": 1,
+   "source": "tab",
+   "applies": true,
+   "reviews": 11424,
+   "with_text": 8744
+  },
+  "refused": null,
+  "link": {
+   "label": "not_as_described",
+   "dimension": "aspect",
+   "linked": true,
+   "candidates": 963,
+   "filters": {
+    "star": 1,
+    "aspect": "wrong item or not as described"
+   },
+   "text": "Top aspect: wrong item or not as described → searching 1★ reviews that mention it (963 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 1★ reviews, wrong item or not as described is mentioned most: 11.3% of written reviews (991 reviews). Next: defect, broken or not working (7.5%), quality, material or finish (6.2%). The  customers  say  they  received  the  wrong  item  or  not  as  described .",
+  "takeaway": "In 1★ reviews, wrong item or not as described comes up most among product aspects: 11% of written reviews mention it.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "not_as_described 11.3",
+    "actual": "not_as_described 11.3"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 1★",
+    "actual": "5 reviews; stars [1]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "1",
+    "actual": "1"
+   },
+   {
+    "check": "reviews mention the aspect",
+    "passed": true,
+    "expected": "5 mention not_as_described",
+    "actual": "5 of 5"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C21",
+  "kind": "star in the question overrides the tab, with an aspect",
+  "question": "what do 1-star reviewers say about the price?",
+  "scope": 3,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say; the question names 1★, overriding the 3★ tab; it names price or value for money, so only the 546 indexed reviews that mention it are searched",
+  "tier": {
+   "tab": 3,
+   "star": 1,
+   "source": "question",
+   "applies": true,
+   "reviews": 11424,
+   "with_text": 8744
+  },
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "The 1-star reviewers mention that the price was not as expected. \n\n[R1] The price was \"cobrado\" (charged), but no further comment is made about its value.\n\n[R2] The reviewer mentions that they paid 2 units but received only 1, implying that the price was not as expected.\n\n[R3] The reviewer was charged for the \"edição especial\" (special edition) product, which is priced at 51.90, but they were expecting to pay 199.00.\n\n[R4] No comment is made about the price in this review.\n\n[R5] The reviewer was charged for the product, but it was cancelled due to \"falta de estoque\" (stock issue), and the price of the same product is now 800 reais more expensive.",
+  "takeaway": "In 1★ reviews, 6.3% of written reviews mention price or value for money.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 1★",
+    "actual": "5 reviews; stars [1]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "1",
+    "actual": "1"
+   },
+   {
+    "check": "reviews mention the aspect",
+    "passed": true,
+    "expected": "5 mention value_for_money",
+    "actual": "5 of 5"
+   },
+   {
+    "check": "route reason",
+    "passed": true,
+    "expected": "overriding the 3★ tab",
+    "actual": "asks what customers say; the question names 1★, overriding the 3★ tab; it names price or value for money, so only the 546 indexed reviews that mention it are searched"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C22",
+  "kind": "frozen question, no special treatment (aspect and takeaway as for any question)",
+  "question": "What do 4-star reviewers say about delivery speed?",
+  "scope": null,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say; it names the delivery, so only the 2,244 indexed reviews that mention it are searched",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "According to the evidence, 4-star reviewers say that the delivery speed was \"rapidez na entrega\" [R1], \"rapidez na entrega superou as expectativas\" [R3], \"Muito rapido a entrega produto\" [R4], and \"Prazo da entrega bem rápido\" [R5]. They all seem to be satisfied with the delivery speed, with some reviewers even exceeding their expectations.",
+  "takeaway": "In 4★ reviews, 39% of written reviews mention the delivery.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 4★",
+    "actual": "5 reviews; stars [4]"
+   },
+   {
+    "check": "frozen: treated like any question",
+    "passed": true,
+    "expected": "aspect and takeaway",
+    "actual": "aspect {'keys': [], 'family': 'delivery', 'label': 'the delivery', 'reviews': 2244}, takeaway yes"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C23",
+  "kind": "insight: category with most quality complaints (2★)",
+  "question": "which category has the most complaints about quality and what do they say",
+  "scope": 2,
+  "passed": true,
+  "route": "insight",
+  "why": "asks for a ranking from the data and then what those customers write",
+  "tier": {
+   "tab": 2,
+   "star": 2,
+   "source": "tab",
+   "applies": true,
+   "reviews": 3151,
+   "with_text": 2145
+  },
+  "refused": null,
+  "link": {
+   "label": "bed_bath_table",
+   "dimension": "product_category",
+   "linked": true,
+   "candidates": 65,
+   "filters": {
+    "star": 2,
+    "aspect": "quality, material or finish",
+    "category": "bed_bath_table"
+   },
+   "text": "Top category: bed_bath_table → searching 2★ reviews in that category that mention quality, material or finish (65 written reviews)",
+   "row": 1
+  },
+  "compare": null,
+  "answer": "Within 2★ reviews, bed_bath_table has the most written reviews that mention quality, material or finish: 67. Next: furniture_decor (19), telephony (14). Reviews of orders with no recorded category are left out. The  customers  complain  about  the  quality  of  the  product ,  stating  it  is  not  as  expected  [ R 3 ]  [ R 5 ].  The  product 's  material  is  described  as  \" de  f elp uda \"  ( felt -like ),  implying  a  poor  finish  [ R 4 ].",
+  "takeaway": "In 2★ reviews, bed_bath_table has the most reviews that mention quality, material or finish: 25% of its written reviews.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "insight",
+    "actual": "insight"
+   },
+   {
+    "check": "top row",
+    "passed": true,
+    "expected": "bed_bath_table 67",
+    "actual": "bed_bath_table 67"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 2★, category bed_bath_table",
+    "actual": "5 reviews; stars [2]"
+   },
+   {
+    "check": "tier",
+    "passed": true,
+    "expected": "2",
+    "actual": "2"
+   },
+   {
+    "check": "reviews mention the aspect",
+    "passed": true,
+    "expected": "5 mention quality_material",
+    "actual": "5 of 5"
+   },
+   {
+    "check": "talk block product share",
+    "passed": true,
+    "expected": "42.3",
+    "actual": "42.3"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C24",
+  "kind": "negative share of an aspect",
+  "question": "share of reviews mentioning the seller that read negative",
+  "scope": null,
+  "passed": true,
+  "route": "data",
+  "why": "asks for a count, average, share or ranking",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "Share of the reviews mentioning seller, store or stock whose words read as negative (text model): 39.2%. That is 4,966 of 40,950 written reviews.",
+  "takeaway": "39% of the reviews that mention seller, store or stock read negative.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "data",
+    "actual": "data"
+   },
+   {
+    "check": "value",
+    "passed": true,
+    "expected": "39.2",
+    "actual": "[39.2, 4966, 40950]"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C25",
+  "kind": "mixed signals: 5★ reviews whose words read negative",
+  "question": "What do 5-star reviewers complain about?",
+  "scope": null,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say; searching 5★ reviews whose words read negative: 563 reviews",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "According to the evidence, 5-star reviewers complain about the following:\n\n* [R2] Poor product quality.\n* [R3] High shipping cost, considering the customer bought 5 products.\n* [R4] Lack of seriousness in the pre-purchase process.\n* [R5] Defective product that arrived.\n\nNote that these complaints are from 5-star reviewers, which may seem counterintuitive.",
+  "takeaway": "About 2.9% of written 5★ reviews read negative: the words disagree with the high score.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 5★",
+    "actual": "5 reviews; stars [5]"
+   },
+   {
+    "check": "reviews read the asked way",
+    "passed": true,
+    "expected": "negative",
+    "actual": "negative, negative, negative, negative, negative"
+   },
+   {
+    "check": "takeaway count",
+    "passed": true,
+    "expected": "590",
+    "actual": "found"
+   },
+   {
+    "check": "route reason",
+    "passed": true,
+    "expected": "searching 5★ reviews whose words read negative",
+    "actual": "asks what customers say; searching 5★ reviews whose words read negative: 563 reviews"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C26",
+  "kind": "mixed signals: 1★ reviews whose words read positive",
+  "question": "Why do some 1-star reviews sound positive?",
+  "scope": null,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what 1★ reviews say in the opposite tone to their stars; searching 1★ reviews whose words read positive: 149 reviews",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "Some 1-star reviews sound positive because they mention that the product \"surpassed expectations\" [R1], \"was better than expected\" [R2], \"seemed good\" [R4], or that the customer was \"well-attended\" [R5] despite receiving a defective product. This suggests that the customer's negative experience was mitigated by the customer service, making the review sound more positive than it would if they had only mentioned the product's quality.",
+  "takeaway": "About 2.3% of written 1★ reviews read positive: the words disagree with the low score.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 1★",
+    "actual": "5 reviews; stars [1]"
+   },
+   {
+    "check": "reviews read the asked way",
+    "passed": true,
+    "expected": "positive",
+    "actual": "positive, positive, positive, positive, positive"
+   },
+   {
+    "check": "takeaway count",
+    "passed": true,
+    "expected": "200",
+    "actual": "found"
+   },
+   {
+    "check": "route reason",
+    "passed": true,
+    "expected": "searching 1★ reviews whose words read positive",
+    "actual": "asks what 1★ reviews say in the opposite tone to their stars; searching 1★ reviews whose words read positive: 149 reviews"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C27",
+  "kind": "mixed signals: 3★ both ways",
+  "question": "What do 3-star reviewers praise and criticise?",
+  "scope": null,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say; searching 3★ reviews on both sides: 3 whose words read positive (584 reviews) and 2 whose words read negative (1,305 reviews)",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "According to the evidence, 3-star reviewers praise the product's material quality [R3] and the customer's ability to protect their device [R3]. However, they criticize the product's quality itself [R3], as well as the shipping process, with some reviewers experiencing delays or non-delivery [R5].",
+  "takeaway": "3★ reviews are genuinely mixed: 38% of their words read negative, the rest positive or neutral.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 3★",
+    "actual": "5 reviews; stars [3]"
+   },
+   {
+    "check": "reviews read the asked way",
+    "passed": true,
+    "expected": "negative and positive",
+    "actual": "positive, positive, negative, positive, negative"
+   },
+   {
+    "check": "takeaway count",
+    "passed": true,
+    "expected": "1,350",
+    "actual": "found"
+   },
+   {
+    "check": "route reason",
+    "passed": true,
+    "expected": "searching 3★ reviews on both sides",
+    "actual": "asks what customers say; searching 3★ reviews on both sides: 3 whose words read positive (584 reviews) and 2 whose words read negative (1,305 reviews)"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ },
+ {
+  "id": "C28",
+  "kind": "mixed signals: an expected tone is not a mismatch",
+  "question": "What do 5-star reviewers praise?",
+  "scope": null,
+  "passed": true,
+  "route": "voice",
+  "why": "asks what customers say",
+  "tier": null,
+  "refused": null,
+  "link": null,
+  "compare": null,
+  "answer": "According to the evidence, 5-star reviewers praise the product's quality. Specifically, they mention that the product is of good quality, has excellent quality, is of high quality, and has excellent quality.",
+  "takeaway": "In 5★ reviews, early or on time comes up most among the specific aspects: 42% of written reviews.",
+  "checks": [
+   {
+    "check": "route",
+    "passed": true,
+    "expected": "voice",
+    "actual": "voice"
+   },
+   {
+    "check": "reviews",
+    "passed": true,
+    "expected": "5 reviews, all 5★",
+    "actual": "5 reviews; stars [5]"
+   },
+   {
+    "check": "no mismatch filter",
+    "passed": true,
+    "expected": "plain tier search",
+    "actual": "asks what customers say"
+   },
+   {
+    "check": "no unknown citation",
+    "passed": true,
+    "expected": "0",
+    "actual": "0"
+   }
+  ]
+ }
+]

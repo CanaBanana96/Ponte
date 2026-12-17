@@ -1,0 +1,21 @@
+agent_id,display_name,team,source_record_id,origin,source_dataset,source_version,synthetic_link
+SYN-AGENT-001,Agent 001,customer_care,agent-1,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-002,Agent 002,customer_care,agent-2,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-003,Agent 003,customer_care,agent-3,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-004,Agent 004,customer_care,agent-4,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-005,Agent 005,customer_care,agent-5,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-006,Agent 006,customer_care,agent-6,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-007,Agent 007,customer_care,agent-7,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-008,Agent 008,customer_care,agent-8,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-009,Agent 009,customer_care,agent-9,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-010,Agent 010,customer_care,agent-10,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-011,Agent 011,order_support,agent-11,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-012,Agent 012,order_support,agent-12,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-013,Agent 013,order_support,agent-13,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-014,Agent 014,order_support,agent-14,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-015,Agent 015,order_support,agent-15,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-016,Agent 016,order_support,agent-16,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-017,Agent 017,order_support,agent-17,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-018,Agent 018,order_support,agent-18,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-019,Agent 019,order_support,agent-19,synthetic,capstone_service_simulation,2,True
+SYN-AGENT-020,Agent 020,order_support,agent-20,synthetic,capstone_service_simulation,2,True

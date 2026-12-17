@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+.env.*
+!.env.example
+src/config.py
+logs/
+web/node_modules/
+data/raw/kaggle/olist_v2/*.csv
+data/raw/kaggle/olist_v2/*.zip
+models/ponte_index/*.npy
+models/ponte_index/*.json
+!models/ponte_index/translations.json
+!models/ponte_index/expansion_cache.json
+.Rhistory

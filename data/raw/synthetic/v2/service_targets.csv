@@ -1,0 +1,10 @@
+target_id,channel,priority,effective_from,effective_to,first_response_target_hours,resolution_target_hours,source_record_id,origin,source_dataset,source_version,synthetic_link
+SYN-SLA-email-low,email,low,2016-01-01 00:00:00,2019-01-01 00:00:00,48,168,target-email-low,synthetic,capstone_service_simulation,2,True
+SYN-SLA-email-normal,email,normal,2016-01-01 00:00:00,2019-01-01 00:00:00,24,72,target-email-normal,synthetic,capstone_service_simulation,2,True
+SYN-SLA-email-high,email,high,2016-01-01 00:00:00,2019-01-01 00:00:00,8,24,target-email-high,synthetic,capstone_service_simulation,2,True
+SYN-SLA-chat-low,chat,low,2016-01-01 00:00:00,2019-01-01 00:00:00,4,168,target-chat-low,synthetic,capstone_service_simulation,2,True
+SYN-SLA-chat-normal,chat,normal,2016-01-01 00:00:00,2019-01-01 00:00:00,1,72,target-chat-normal,synthetic,capstone_service_simulation,2,True
+SYN-SLA-chat-high,chat,high,2016-01-01 00:00:00,2019-01-01 00:00:00,0.25,24,target-chat-high,synthetic,capstone_service_simulation,2,True
+SYN-SLA-phone-low,phone,low,2016-01-01 00:00:00,2019-01-01 00:00:00,2,168,target-phone-low,synthetic,capstone_service_simulation,2,True
+SYN-SLA-phone-normal,phone,normal,2016-01-01 00:00:00,2019-01-01 00:00:00,0.5,72,target-phone-normal,synthetic,capstone_service_simulation,2,True
+SYN-SLA-phone-high,phone,high,2016-01-01 00:00:00,2019-01-01 00:00:00,0.25,24,target-phone-high,synthetic,capstone_service_simulation,2,True

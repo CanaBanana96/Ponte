@@ -1,0 +1,141 @@
+{
+ "split": "test",
+ "n": 12,
+ "p5_v1": 0.533,
+ "p5_v2": 0.633,
+ "questions_with_aspect": 10,
+ "per_question": [
+  {
+   "id": "S1-E4",
+   "question": "What do 1-star reviews say about deliveries that never arrived?",
+   "difficulty": "easy",
+   "route": "voice",
+   "theme": "late",
+   "aspect": "late or never arrived",
+   "aspect_reviews": 3236,
+   "p5_v1": 0.8,
+   "p5_v2": 1.0
+  },
+  {
+   "id": "S1-M4",
+   "question": "What do 1-star reviewers say about trying to contact support?",
+   "difficulty": "medium",
+   "route": "voice",
+   "theme": "noreply",
+   "aspect": "support and replies",
+   "aspect_reviews": 1649,
+   "p5_v1": 0.8,
+   "p5_v2": 0.8
+  },
+  {
+   "id": "S1-H2",
+   "question": "Why do 1-star customers in the Northeast complain, and what has the policy changed for their deliveries?",
+   "difficulty": "hard",
+   "route": "hybrid",
+   "theme": "late",
+   "aspect": "the delivery",
+   "aspect_reviews": 592,
+   "p5_v1": 0.8,
+   "p5_v2": 0.8
+  },
+  {
+   "id": "S2-E4",
+   "question": "What do 2-star reviews say about late deliveries?",
+   "difficulty": "easy",
+   "route": "voice",
+   "theme": "late",
+   "aspect": "late or never arrived",
+   "aspect_reviews": 550,
+   "p5_v1": 0.6,
+   "p5_v2": 0.4
+  },
+  {
+   "id": "S2-M4",
+   "question": "What problems with the product itself do 2-star reviewers mention?",
+   "difficulty": "medium",
+   "route": "voice",
+   "theme": "damaged",
+   "aspect": "the product",
+   "aspect_reviews": 724,
+   "p5_v1": 0.2,
+   "p5_v2": 0.2
+  },
+  {
+   "id": "S2-H3",
+   "question": "What do 2-star reviewers say about quality, and how should those complaints be recorded?",
+   "difficulty": "hard",
+   "route": "hybrid",
+   "theme": "quality",
+   "aspect": "quality, material or finish",
+   "aspect_reviews": 195,
+   "p5_v1": 0.6,
+   "p5_v2": 1.0
+  },
+  {
+   "id": "S3-E4",
+   "question": "What do 3-star reviewers say about delivery times?",
+   "difficulty": "easy",
+   "route": "voice",
+   "theme": "late",
+   "aspect": "the delivery",
+   "aspect_reviews": 1393,
+   "p5_v1": 0.8,
+   "p5_v2": 0.8
+  },
+  {
+   "id": "S3-M4",
+   "question": "What do 3-star reviewers like about their orders?",
+   "difficulty": "medium",
+   "route": "voice",
+   "theme": "satisfied",
+   "aspect": null,
+   "aspect_reviews": null,
+   "p5_v1": 0.0,
+   "p5_v2": 0.0
+  },
+  {
+   "id": "S3-H2",
+   "question": "What damage do 3-star reviewers mention, and which sellers must use padded packaging?",
+   "difficulty": "hard",
+   "route": "hybrid",
+   "theme": "damaged",
+   "aspect": "packaging or defect, broken or not working or seller, store or stock",
+   "aspect_reviews": 623,
+   "p5_v1": 0.0,
+   "p5_v2": 0.6
+  },
+  {
+   "id": "S4-E3",
+   "question": "What do 4-star reviewers praise most?",
+   "difficulty": "easy",
+   "route": "voice",
+   "theme": "satisfied",
+   "aspect": null,
+   "aspect_reviews": null,
+   "p5_v1": 0.6,
+   "p5_v2": 0.6
+  },
+  {
+   "id": "S4-M3",
+   "question": "What do 4-star reviewers say about delivery speed?",
+   "difficulty": "medium",
+   "route": "voice",
+   "theme": "fast",
+   "aspect": "the delivery",
+   "aspect_reviews": 2244,
+   "p5_v1": 1.0,
+   "p5_v2": 1.0
+  },
+  {
+   "id": "S5-M2",
+   "question": "Do 5-star reviewers say the products matched the listing?",
+   "difficulty": "medium",
+   "route": "voice",
+   "theme": "asdescribed",
+   "aspect": "as described or as expected",
+   "aspect_reviews": 2141,
+   "p5_v1": 0.2,
+   "p5_v2": 0.4
+  }
+ ]
+}

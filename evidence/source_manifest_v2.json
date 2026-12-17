@@ -1,0 +1,65 @@
+{
+  "created": "2026-11-13",
+  "synthetic_version": 2,
+  "generator": "scripts/source_data_v2.py",
+  "generator_sha256": "829a368f1057851e637ffa91ddb2e4cc6102cc7cf3efc727b4d58a23c9192faf",
+  "public_snapshot": "unchanged; see evidence/source_manifest.json",
+  "files": [
+    {
+      "path": "data/raw/synthetic/v2/agents.csv",
+      "origin": "synthetic",
+      "bytes": 1927,
+      "sha256": "b70466b3249642a7209987998fed02e5fd2c79c8aae7e9618cc318d667e76e86",
+      "rows": 20
+    },
+    {
+      "path": "data/raw/synthetic/v2/generation_config.json",
+      "origin": "synthetic",
+      "bytes": 845,
+      "sha256": "88da4e0ea3d4a5d2d38b7e8b67bc29787fbd761b784772949efab6db8523e047",
+      "rows": null
+    },
+    {
+      "path": "data/raw/synthetic/v2/knowledge_documents.jsonl",
+      "origin": "synthetic",
+      "bytes": 9156,
+      "sha256": "657c0175a243ec4897370b47a2f8e174e4f51c9cd9f0930666e45baf01fe9f9c",
+      "rows": 12
+    },
+    {
+      "path": "data/raw/synthetic/v2/service_targets.csv",
+      "origin": "synthetic",
+      "bytes": 1431,
+      "sha256": "e6d15b233239db8316094c6817e38405b71a658359449d44341ce642d10b5acc",
+      "rows": 9
+    },
+    {
+      "path": "data/raw/synthetic/v2/service_tickets.csv",
+      "origin": "synthetic",
+      "bytes": 1391228,
+      "sha256": "91bf821be413db5e5e444c3629e137dac4435573b99a5f504f2c0493255bcaa6",
+      "rows": 3000
+    },
+    {
+      "path": "data/raw/synthetic/v2/support_conversations.jsonl",
+      "origin": "synthetic",
+      "bytes": 2428889,
+      "sha256": "7f2a4a0b16e97eb3f1c575aa5cfb0e6de885143703d97181fa46490cfff095fc",
+      "rows": 3000
+    },
+    {
+      "path": "data/raw/synthetic/v2/survey_responses.csv",
+      "origin": "synthetic",
+      "bytes": 437725,
+      "sha256": "b8af5d33975f457900a6cb8680eacbffd7f3418218aadd91254d798baff41d63",
+      "rows": 2000
+    },
+    {
+      "path": "data/raw/synthetic/v2/ticket_events.csv",
+      "origin": "synthetic",
+      "bytes": 1361429,
+      "sha256": "117f0261756ee78f1b82f2127b6d3fcbdb58252c6c6595c29ca1edad7575dd92",
+      "rows": 8388
+    }
+  ]
+}

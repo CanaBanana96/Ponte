@@ -1,0 +1,33 @@
+Query:
+
+SELECT COUNT(*), ROUND(AVG(review_score), 2)
+FROM warehouse.fact_review
+WHERE review_created_at >= TIMESTAMP '2018-08-01' AND review_created_at < TIMESTAMP '2018-08-08'
+
+Plan before the index:
+Aggregate  (cost=3933.31..3933.33 rows=1 width=40) (actual time=22.358..22.359 rows=1.00 loops=1)
+  Buffers: shared hit=2246
+  ->  Seq Scan on fact_review  (cost=0.00..3930.50 rows=562 width=2) (actual time=0.066..21.335 rows=1780.00 loops=1)
+        Filter: ((review_created_at >= '2018-08-01 00:00:00'::timestamp without time zone) AND (review_created_at < '2018-08-08 00:00:00'::timestamp without time zone))
+        Rows Removed by Filter: 97444
+        Buffers: shared hit=2246
+Planning:
+  Buffers: shared hit=115 read=4
+Planning Time: 1.537 ms
+Execution Time: 22.580 ms
+
+Plan after CREATE INDEX idx_fact_review_created_at:
+Aggregate  (cost=2273.46..2273.47 rows=1 width=40) (actual time=0.624..0.625 rows=1.00 loops=1)
+  Buffers: shared hit=1232 read=2
+  ->  Bitmap Heap Scan on fact_review  (cost=26.33..2264.65 rows=1760 width=2) (actual time=0.134..0.555 rows=1780.00 loops=1)
+        Recheck Cond: ((review_created_at >= '2018-08-01 00:00:00'::timestamp without time zone) AND (review_created_at < '2018-08-08 00:00:00'::timestamp without time zone))
+        Heap Blocks: exact=1231
+        Buffers: shared hit=1232 read=2
+        ->  Bitmap Index Scan on idx_fact_review_created_at  (cost=0.00..25.89 rows=1760 width=0) (actual time=0.072..0.072 rows=1780.00 loops=1)
+              Index Cond: ((review_created_at >= '2018-08-01 00:00:00'::timestamp without time zone) AND (review_created_at < '2018-08-08 00:00:00'::timestamp without time zone))
+              Index Searches: 1
+              Buffers: shared hit=1 read=2
+Planning:
+  Buffers: shared hit=33 read=3
+Planning Time: 0.325 ms
+Execution Time: 0.646 ms

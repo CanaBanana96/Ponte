@@ -1,0 +1,8 @@
+{
+  "frozen_on": "2026-11-16",
+  "sha256": {
+    "questions_rag.jsonl": "c20da3d40096759fdbb1caac2db8bdc217b697cf752d9206a84c841af3505331",
+    "questions_nl2sql.jsonl": "3431382322c3ff882ca9e03f8377a0dfb108124eca2ceadb01754e03e73861b9",
+    "questions_abstain.jsonl": "a03dac40df227ea0f12cd6805f7adac222b40fea65d8946d3fbfc18e55e13ecc"
+  }
+}

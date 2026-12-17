@@ -1,0 +1,1261 @@
+{
+ "split": "tune",
+ "policy": [
+  {
+   "config": "A  section chunks, vector only (baseline)",
+   "n": 18,
+   "hit": 1.0,
+   "recall": 0.972,
+   "mrr": 0.926,
+   "context": 639.111,
+   "recall_easy": 1.0,
+   "recall_medium": 0.875,
+   "recall_hard": 1.0,
+   "per_question": [
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 909,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 639,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.3333333333333333,
+     "context": 562,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 783,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 501,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 594,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 0.3333333333333333,
+     "context": 490,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 632,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 575,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 659,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 724,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 628,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 550,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 900,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 529,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 543,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 782,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 504,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "config": "B  100-token windows, vector only",
+   "n": 18,
+   "hit": 1.0,
+   "recall": 0.972,
+   "mrr": 0.935,
+   "context": 497.222,
+   "recall_easy": 1.0,
+   "recall_medium": 0.875,
+   "recall_hard": 1.0,
+   "per_question": [
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 508,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 474,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.3333333333333333,
+     "context": 446,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 446,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 510,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 446,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "config": "C  clause chunks, vector only",
+   "n": 18,
+   "hit": 0.833,
+   "recall": 0.759,
+   "mrr": 0.713,
+   "context": 299.222,
+   "recall_easy": 1.0,
+   "recall_medium": 0.25,
+   "recall_hard": 0.733,
+   "per_question": [
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 385,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 245,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.16666666666666666,
+     "context": 290,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.6666666666666666,
+     "mrr": 1.0,
+     "context": 433,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 246,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 212,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.16666666666666666,
+     "context": 293,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 1.0,
+     "context": 272,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 262,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 275,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 309,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 1.0,
+     "context": 248,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 295,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 416,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.0,
+     "context": 301,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 232,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 410,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 262,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "config": "D  clause + table-row chunks, vector only",
+   "n": 18,
+   "hit": 0.778,
+   "recall": 0.704,
+   "mrr": 0.667,
+   "context": 262.389,
+   "recall_easy": 0.889,
+   "recall_medium": 0.25,
+   "recall_hard": 0.733,
+   "per_question": [
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.16666666666666666,
+     "context": 267,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 245,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.16666666666666666,
+     "context": 290,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.6666666666666666,
+     "mrr": 1.0,
+     "context": 252,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 246,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 212,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.16666666666666666,
+     "context": 293,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 1.0,
+     "context": 272,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 262,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 275,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 309,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 1.0,
+     "context": 248,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 295,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 244,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.0,
+     "context": 285,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 232,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 234,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 262,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "config": "D  + BM25 keywords (RRF)",
+   "n": 18,
+   "hit": 0.944,
+   "recall": 0.898,
+   "mrr": 0.713,
+   "context": 277.222,
+   "recall_easy": 1.0,
+   "recall_medium": 0.625,
+   "recall_hard": 0.933,
+   "per_question": [
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.3333333333333333,
+     "context": 267,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 245,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 317,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.6666666666666666,
+     "mrr": 1.0,
+     "context": 328,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 238,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 273,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 0.5,
+     "context": 250,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 322,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 301,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 304,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 339,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 245,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 301,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 271,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 0.0,
+     "recall": 0.0,
+     "mrr": 0.0,
+     "context": 275,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 242,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 230,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 242,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "config": "E  D + BM25, whole parent section returned",
+   "n": 18,
+   "hit": 1.0,
+   "recall": 0.972,
+   "mrr": 0.917,
+   "context": 390.778,
+   "recall_easy": 1.0,
+   "recall_medium": 0.875,
+   "recall_hard": 1.0,
+   "per_question": [
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 590,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 400,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 390,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 495,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 273,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 465,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 0.5,
+     "context": 302,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 482,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 314,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 360,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 463,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 340,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 314,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 560,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 294,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 279,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 434,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 279,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "config": "Routed: match C or D by question type, return section",
+   "n": 18,
+   "hit": 1.0,
+   "recall": 0.972,
+   "mrr": 0.917,
+   "context": 390.778,
+   "recall_easy": 1.0,
+   "recall_medium": 0.875,
+   "recall_hard": 1.0,
+   "per_question": [
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 590,
+     "id": "S1-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 400,
+     "id": "S1-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 0.5,
+     "context": 390,
+     "id": "S1-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 495,
+     "id": "S1-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 273,
+     "id": "S2-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 465,
+     "id": "S2-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 0.5,
+     "mrr": 0.5,
+     "context": 302,
+     "id": "S2-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 482,
+     "id": "S2-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 314,
+     "id": "S3-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 360,
+     "id": "S3-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 463,
+     "id": "S3-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 340,
+     "id": "S3-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 314,
+     "id": "S4-E1",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 560,
+     "id": "S4-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 294,
+     "id": "S4-M1",
+     "difficulty": "medium"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 279,
+     "id": "S4-H1",
+     "difficulty": "hard"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 434,
+     "id": "S5-E2",
+     "difficulty": "easy"
+    },
+    {
+     "hit": 1.0,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "context": 279,
+     "id": "S5-H1",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "config": "Vector only, no filters (baseline)",
+   "n": 4,
+   "p5": 0.15,
+   "per_question": [
+    {
+     "id": "S4-H1",
+     "difficulty": "hard",
+     "p5": 0.0,
+     "distinct": 5
+    },
+    {
+     "id": "S5-E1",
+     "difficulty": "easy",
+     "p5": 0.2,
+     "distinct": 5
+    },
+    {
+     "id": "S5-M1",
+     "difficulty": "medium",
+     "p5": 0.4,
+     "distinct": 5
+    },
+    {
+     "id": "S5-H1",
+     "difficulty": "hard",
+     "p5": 0.0,
+     "distinct": 5
+    }
+   ]
+  },
+  {
+   "config": "+ star and region filters",
+   "n": 4,
+   "p5": 0.75,
+   "per_question": [
+    {
+     "id": "S4-H1",
+     "difficulty": "hard",
+     "p5": 1.0,
+     "distinct": 5
+    },
+    {
+     "id": "S5-E1",
+     "difficulty": "easy",
+     "p5": 0.6,
+     "distinct": 5
+    },
+    {
+     "id": "S5-M1",
+     "difficulty": "medium",
+     "p5": 0.8,
+     "distinct": 5
+    },
+    {
+     "id": "S5-H1",
+     "difficulty": "hard",
+     "p5": 0.6,
+     "distinct": 5
+    }
+   ]
+  },
+  {
+   "config": "+ BM25 on the English question",
+   "n": 4,
+   "p5": 0.55,
+   "per_question": [
+    {
+     "id": "S4-H1",
+     "difficulty": "hard",
+     "p5": 0.6,
+     "distinct": 5
+    },
+    {
+     "id": "S5-E1",
+     "difficulty": "easy",
+     "p5": 0.6,
+     "distinct": 5
+    },
+    {
+     "id": "S5-M1",
+     "difficulty": "medium",
+     "p5": 0.6,
+     "distinct": 5
+    },
+    {
+     "id": "S5-H1",
+     "difficulty": "hard",
+     "p5": 0.4,
+     "distinct": 5
+    }
+   ]
+  },
+  {
+   "config": "+ BM25 on Llama's Portuguese expansion",
+   "n": 4,
+   "p5": 0.65,
+   "per_question": [
+    {
+     "id": "S4-H1",
+     "difficulty": "hard",
+     "p5": 0.8,
+     "distinct": 5
+    },
+    {
+     "id": "S5-E1",
+     "difficulty": "easy",
+     "p5": 0.4,
+     "distinct": 5
+    },
+    {
+     "id": "S5-M1",
+     "difficulty": "medium",
+     "p5": 0.4,
+     "distinct": 5
+    },
+    {
+     "id": "S5-H1",
+     "difficulty": "hard",
+     "p5": 1.0,
+     "distinct": 5
+    }
+   ]
+  },
+  {
+   "config": "+ MMR diversity",
+   "n": 4,
+   "p5": 0.65,
+   "per_question": [
+    {
+     "id": "S4-H1",
+     "difficulty": "hard",
+     "p5": 0.8,
+     "distinct": 5
+    },
+    {
+     "id": "S5-E1",
+     "difficulty": "easy",
+     "p5": 0.4,
+     "distinct": 5
+    },
+    {
+     "id": "S5-M1",
+     "difficulty": "medium",
+     "p5": 0.4,
+     "distinct": 5
+    },
+    {
+     "id": "S5-H1",
+     "difficulty": "hard",
+     "p5": 1.0,
+     "distinct": 5
+    }
+   ]
+  }
+ ]
+}

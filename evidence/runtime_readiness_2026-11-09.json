@@ -1,0 +1,43 @@
+{
+  "checked_on": "2026-11-09",
+  "method": "Read-only loopback checks; no services started, stopped or configured.",
+  "tcp_listeners": {
+    "mysql_3306": true,
+    "postgresql_5432": true,
+    "mongodb_27017": true,
+    "ollama_11434": true
+  },
+  "postgresql_query": {
+    "status": "SELECT version() succeeded",
+    "server_version": "PostgreSQL 18.6 (Homebrew)"
+  },
+  "mysql_query": {
+    "status": "Not tested; authentication/configuration remains for implementation"
+  },
+  "mongodb_query": {
+    "status": "Not tested; authentication/configuration remains for implementation"
+  },
+  "ollama": {
+    "api_version": "0.33.2",
+    "models": [
+      {
+        "name": "llama3.2:latest",
+        "bytes": 2019393189
+      },
+      {
+        "name": "llama3.2:3b",
+        "bytes": 2019393189
+      },
+      {
+        "name": "qwen3:4b",
+        "bytes": 2497293931
+      }
+    ],
+    "llama_inference_tested": false
+  },
+  "tooling_notes": [
+    "mongosh --version fails because its Node dependency cannot find libsimdjson.34.dylib. No repair attempted; Python is the planned MongoDB application connector.",
+    "Initial restricted-process port checks could not access loopback; direct approved checks confirmed the four listeners."
+  ],
+  "source_databases_created_in_this_phase": false
+}

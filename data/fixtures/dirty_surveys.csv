@@ -1,0 +1,7 @@
+survey_id,ticket_id,order_id,customer_id,responded_at,csat_score,response_text,source_record_id,origin,source_dataset,source_version,synthetic_link
+FIXTURE-SURVEY-01,,68743b7445ab5ce45c40b8490752c44d,cde0fab0e97c1807c7b4e1360483b507,2018-06-07 22:01:48,4,Missing ticket reference.,FIXTURE-SURVEY-01,synthetic,dirty_fixture,1,True
+FIXTURE-SURVEY-02,SYN-TICKET-00554,68743b7445ab5ce45c40b8490752c44d,cde0fab0e97c1807c7b4e1360483b507,2018-06-07 22:01:48,9,Score outside the 1-5 range.,FIXTURE-SURVEY-02,synthetic,dirty_fixture,1,True
+FIXTURE-SURVEY-03,SYN-TICKET-00554,68743b7445ab5ce45c40b8490752c44d,cde0fab0e97c1807c7b4e1360483b507,2018-06-07 22:01:48,abc,Score is not a number.,FIXTURE-SURVEY-03,synthetic,dirty_fixture,1,True
+FIXTURE-SURVEY-04,NO-SUCH-TICKET,68743b7445ab5ce45c40b8490752c44d,cde0fab0e97c1807c7b4e1360483b507,2018-06-07 22:01:48,3,Ticket does not exist.,FIXTURE-SURVEY-04,synthetic,dirty_fixture,1,True
+FIXTURE-SURVEY-05,SYN-TICKET-00554,68743b7445ab5ce45c40b8490752c44d,cde0fab0e97c1807c7b4e1360483b507,,3,Response time is missing.,FIXTURE-SURVEY-05,synthetic,dirty_fixture,1,True
+SYN-SURVEY-00001,SYN-TICKET-00554,68743b7445ab5ce45c40b8490752c44d,cde0fab0e97c1807c7b4e1360483b507,2018-06-07 22:01:48,4,I am satisfied with the service.,SYN-SURVEY-00001,synthetic,dirty_fixture,1,True

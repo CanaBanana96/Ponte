@@ -1,0 +1,216 @@
+{
+  "model_version": "tfidf-logreg-v2-oof / embedding-logreg-v2",
+  "review_sentiment": {
+    "train_rows": 32754,
+    "test_rows": 8196,
+    "classes": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "macro_f1": 0.6642,
+    "baseline_macro_f1": 0.2613,
+    "accuracy": 0.7978,
+    "baseline_accuracy": 0.6447,
+    "per_class": {
+      "negative": {
+        "precision": 0.7823479005998286,
+        "recall": 0.825497287522604,
+        "f1-score": 0.8033435987681479,
+        "support": 2212.0
+      },
+      "neutral": {
+        "precision": 0.2341824157764996,
+        "recall": 0.40714285714285714,
+        "f1-score": 0.297339593114241,
+        "support": 700.0
+      },
+      "positive": {
+        "precision": 0.9532831001076426,
+        "recall": 0.838001514004542,
+        "f1-score": 0.8919327223285326,
+        "support": 5284.0
+      },
+      "accuracy": 0.7978282088823816,
+      "macro avg": {
+        "precision": 0.6566044721613236,
+        "recall": 0.6902138862233343,
+        "f1-score": 0.6642053047369738,
+        "support": 8196.0
+      },
+      "weighted avg": {
+        "precision": 0.8457331805928691,
+        "recall": 0.7978282088823816,
+        "f1-score": 0.817240880971093,
+        "support": 8196.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1826,
+        315,
+        71
+      ],
+      [
+        269,
+        285,
+        146
+      ],
+      [
+        239,
+        617,
+        4428
+      ]
+    ],
+    "inputs": "original Portuguese review message only (no rating, IDs or dates)",
+    "target": "sentiment derived from the 1-5 rating: 1-2 negative, 3 neutral, 4-5 positive",
+    "limitations": "Ratings are proxy labels, not human-annotated sentiment. Neutral is the smallest class and the hardest to predict.",
+    "stored_predictions": "out-of-fold, 5 folds grouped by customer",
+    "oof_macro_f1": 0.666,
+    "oof_macro_f1_by_fold": [
+      0.6612,
+      0.6743,
+      0.6651,
+      0.6688,
+      0.6608
+    ],
+    "oof_accuracy": 0.8003
+  },
+  "complaint_category": {
+    "evaluation": "5-fold cross-validation grouped by complaint phrasing; scores pooled over out-of-fold predictions",
+    "train_rows": 2419,
+    "test_rows": 3024,
+    "classes": [
+      "billing_payment",
+      "damaged_incorrect_item",
+      "delivery_delay",
+      "missing_item",
+      "other",
+      "refund_return"
+    ],
+    "macro_f1": 0.6754,
+    "macro_f1_by_fold": [
+      0.7383,
+      0.6101,
+      0.6654,
+      0.7336,
+      0.5917
+    ],
+    "baseline_macro_f1": 0.0755,
+    "accuracy": 0.6756,
+    "baseline_accuracy": 0.169,
+    "tfidf_comparison_macro_f1_by_fold": [
+      0.4175,
+      0.4858,
+      0.4182,
+      0.4214,
+      0.3723
+    ],
+    "tfidf_comparison_macro_f1_mean": 0.423,
+    "per_class": {
+      "billing_payment": {
+        "precision": 0.6647727272727273,
+        "recall": 0.7163265306122449,
+        "f1-score": 0.6895874263261297,
+        "support": 490.0
+      },
+      "damaged_incorrect_item": {
+        "precision": 0.676923076923077,
+        "recall": 0.6518518518518519,
+        "f1-score": 0.6641509433962264,
+        "support": 540.0
+      },
+      "delivery_delay": {
+        "precision": 0.7125,
+        "recall": 0.7066115702479339,
+        "f1-score": 0.7095435684647303,
+        "support": 484.0
+      },
+      "missing_item": {
+        "precision": 0.5234521575984991,
+        "recall": 0.5535714285714286,
+        "f1-score": 0.5380906460945034,
+        "support": 504.0
+      },
+      "other": {
+        "precision": 0.7072599531615925,
+        "recall": 0.6317991631799164,
+        "f1-score": 0.6674033149171271,
+        "support": 478.0
+      },
+      "refund_return": {
+        "precision": 0.7779850746268657,
+        "recall": 0.7897727272727273,
+        "f1-score": 0.7838345864661654,
+        "support": 528.0
+      },
+      "accuracy": 0.6755952380952381,
+      "macro avg": {
+        "precision": 0.6771488315971269,
+        "recall": 0.6749888786226838,
+        "f1-score": 0.6754350809441471,
+        "support": 3024.0
+      },
+      "weighted avg": {
+        "precision": 0.6775110325218147,
+        "recall": 0.6755952380952381,
+        "f1-score": 0.6759390103461796,
+        "support": 3024.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        351,
+        32,
+        40,
+        24,
+        7,
+        36
+      ],
+      [
+        6,
+        352,
+        20,
+        106,
+        42,
+        14
+      ],
+      [
+        22,
+        6,
+        342,
+        73,
+        19,
+        22
+      ],
+      [
+        73,
+        60,
+        50,
+        279,
+        17,
+        25
+      ],
+      [
+        34,
+        61,
+        25,
+        34,
+        302,
+        22
+      ],
+      [
+        42,
+        9,
+        3,
+        17,
+        40,
+        417
+      ]
+    ],
+    "model_version": "embedding-logreg-v2",
+    "inputs": "first customer message with order IDs removed (no channel, priority, agent or resolution text)",
+    "target": "complaint category assigned in the simulated ticket data",
+    "limitations": "Tickets are synthetic (source v2: 16 phrasings per category with varied context, secondary concerns and typos). Scores are measured on phrasings unseen in training, but synthetic wording is still more regular than real customer messages."
+  }
+}

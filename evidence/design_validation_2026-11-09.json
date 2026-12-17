@@ -1,0 +1,42 @@
+{
+  "bridge_order_category_pairs": 99470,
+  "bridge_order_product_pairs": 102425,
+  "candidate_key_counts": {
+    "agents": 20,
+    "customers": 99441,
+    "events": 8388,
+    "items": 112650,
+    "orders": 99441,
+    "payments": 103886,
+    "products": 32951,
+    "reviews": 99224,
+    "sellers": 3095,
+    "surveys": 2000,
+    "targets": 9,
+    "tickets": 3000
+  },
+  "checked_manifest_files": 20,
+  "checks": [
+    "manifest hashes",
+    "candidate keys",
+    "public parent references",
+    "ticket and survey ownership",
+    "ticket chronology and status",
+    "positive nonoverlapping targets and one match per ticket",
+    "exact decimal money domains",
+    "rating domains",
+    "event parent references"
+  ],
+  "design_version": "1.0",
+  "person_count": 96096,
+  "source_records_modified": false,
+  "status": "passed_with_documented_source_warnings",
+  "warehouse_created": false,
+  "warnings": {
+    "delivered_status_missing_delivery_timestamp": 8,
+    "delivery_on_estimate_day_after_midnight": 1292,
+    "people_with_multiple_recorded_locations": 252,
+    "reviews_created_before_purchase": 74,
+    "zero_payment_installments": 2
+  }
+}

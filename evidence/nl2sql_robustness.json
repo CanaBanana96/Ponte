@@ -1,0 +1,428 @@
+[
+ {
+  "n": 1,
+  "question": "How many orders were delivered late?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT COUNT(DISTINCT T1.order_id) FROM v_order_context AS T1 INNER JOIN v_order_category AS T2 ON T1.order_id = T2.order_id WHERE T1.delivery_outcome = 'late'",
+  "new_ok": true,
+  "interpreted_as": "Orders delivered late",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Orders delivered late: 6,534.",
+  "reference_first_row": [
+   "6534"
+  ]
+ },
+ {
+  "n": 2,
+  "question": "Which channel has the slowest first response?",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT channel, AVG(first_response_hours) AS average_first_response FROM analytics.v_ticket_service GROUP BY channel ORDER BY AVG(first_response_hours) DESC",
+  "new_ok": true,
+  "interpreted_as": "Median first response by channel, highest first",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "3 channels shown. Highest median first response: chat at 37.6 hours. Lowest: phone at 35.6 hours.",
+  "reference_first_row": [
+   "chat",
+   "37.5666665"
+  ]
+ },
+ {
+  "n": 3,
+  "question": "Which states had the biggest drop in review scores?",
+  "kind": "either",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT customer_state, AVG(review_score) AS average_score, \n       LAG(AVG(review_score), 1) OVER (ORDER BY AVG(review_score) DESC) AS prev_avg_score \nFROM analytics.v_review_experience \nGROUP BY customer_state \nORDER BY average_score DESC",
+  "new_ok": true,
+  "interpreted_as": null,
+  "method": null,
+  "new_declined": true,
+  "summary": "The approved data cannot answer this: 'drop' asks for a change between two periods, which the semantic layer does not compute yet. Ask for the metric by month and compare the months, e.g. 'Average review score by month'.",
+  "reference_first_row": [
+   "RR",
+   "3.6086956521739130"
+  ]
+ },
+ {
+  "n": 4,
+  "question": "What is the average review score by delivery outcome?",
+  "kind": "set",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(CASE WHEN delivery_outcome = 'late' THEN review_score END), 2) AS average_score, COUNT(CASE WHEN delivery_outcome = 'late' THEN 1 END) AS reviews FROM analytics.v_review_experience",
+  "new_ok": true,
+  "interpreted_as": "Average review score by delivery outcome",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "3 outcomes shown. Highest average review score: on_time at 4.29\u2605 (1 to 5). Lowest: unknown at 1.76\u2605 (1 to 5).",
+  "reference_first_row": [
+   "late",
+   "1"
+  ]
+ },
+ {
+  "n": 5,
+  "question": "Do customers in RJ complain more than in SP?",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT complaint_category, ROUND(100.0 * COUNT(*) FILTER (WHERE is_satisfied) / COUNT(*), 1) AS csat_pct FROM analytics.v_survey_experience GROUP BY complaint_category ORDER BY csat_pct",
+  "new_ok": true,
+  "interpreted_as": "Share of reviews with 1 or 2 stars by state, state = RJ or SP",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "RJ: 20.7%. SP: 12.6%. The difference is 8.1 percentage points. Groups with fewer than 30 rows are left out so small samples do not top the list.",
+  "reference_first_row": [
+   "RJ",
+   "0.20736388562475518997"
+  ]
+ },
+ {
+  "n": 6,
+  "question": "How much money did we take in payments in 2017?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT payment_total_brl * 100000 FROM analytics.v_order_context WHERE purchase_month = '2017-12-31'",
+  "new_ok": true,
+  "interpreted_as": "Total payments, year 2017",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Total payments: 7,249,746.73 BRL.",
+  "reference_first_row": [
+   "7249746.73"
+  ]
+ },
+ {
+  "n": 7,
+  "question": "Which sellers have the worst ratings?",
+  "kind": "decline",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT product_category, COUNT(*) AS reviews FROM analytics.v_order_category GROUP BY product_category ORDER BY reviews DESC",
+  "new_ok": true,
+  "interpreted_as": null,
+  "method": null,
+  "new_declined": true,
+  "summary": "The approved data cannot answer this: 'sellers' is not in the approved customer-experience views",
+  "reference_first_row": null
+ },
+ {
+  "n": 8,
+  "question": "Are phone tickets resolved faster than email?",
+  "kind": "set",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(resolution_hours), 2) AS avg_resolution_hours, ROUND(AVG(resolution_hours) FILTER (WHERE channel = 'phone'), 2) AS phone_avg_resolution_hours, ROUND(AVG(resolution_hours) FILTER (WHERE channel = 'email'), 2) AS email_avg_resolution_hours FROM analytics.v_ticket_service",
+  "new_ok": true,
+  "interpreted_as": "Median resolution time by channel, channel = email or phone",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "phone: 156.1 hours. email: 153.6 hours. The difference is 2.5 hours.",
+  "reference_first_row": [
+   "email",
+   "1"
+  ]
+ },
+ {
+  "n": 9,
+  "question": "Top 3 categories by complaints",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT complaint_category, COUNT(*) AS complaints FROM analytics.v_ticket_service GROUP BY complaint_category ORDER BY complaints DESC LIMIT 3",
+  "new_ok": true,
+  "interpreted_as": "Support tickets by complaint category, highest first, top 3",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "3 categories shown. Highest support tickets: damaged_incorrect_item at 540. Lowest: missing_item at 504.",
+  "reference_first_row": [
+   "damaged_incorrect_item",
+   "540"
+  ]
+ },
+ {
+  "n": 10,
+  "question": "Which month had the worst reviews?",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT review_month, COUNT(*) AS reviews, ROUND(100.0 * COUNT(*) FILTER (WHERE is_negative) / COUNT(*), 1) AS negative_reviews FROM analytics.v_review_experience GROUP BY review_month ORDER BY negative_reviews DESC",
+  "new_ok": true,
+  "interpreted_as": "Average review score by month, lowest first",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "23 months shown. Highest average review score: 2017-01 at 4.34\u2605 (1 to 5). Lowest: 2016-12 at 2.36\u2605 (1 to 5).",
+  "reference_first_row": [
+   "2016-12",
+   "2.3555555555555556"
+  ]
+ },
+ {
+  "n": 11,
+  "question": "Do late orders get lower scores?",
+  "kind": "set",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(review_score), 2) AS average_score, COUNT(*) AS reviews FROM analytics.v_review_experience WHERE delivery_outcome = 'late'",
+  "new_ok": true,
+  "interpreted_as": "Average review score by delivery outcome",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "3 outcomes shown. Highest average review score: on_time at 4.29\u2605 (1 to 5). Lowest: unknown at 1.76\u2605 (1 to 5).",
+  "reference_first_row": [
+   "late",
+   "1"
+  ]
+ },
+ {
+  "n": 12,
+  "question": "How quickly do we answer chat tickets?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(first_response_hours), 2) AS average_response_time FROM analytics.v_ticket_service WHERE channel = 'chat'",
+  "new_ok": true,
+  "interpreted_as": "Median first response, channel = chat",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Median first response: 37.6 hours.",
+  "reference_first_row": [
+   "37.6"
+  ]
+ },
+ {
+  "n": 13,
+  "question": "What's the CSAT for billing issues?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT complaint_category, COUNT(*) AS surveys, ROUND(100.0 * COUNT(*) FILTER (WHERE is_satisfied) / COUNT(*), 1) AS csat_pct FROM analytics.v_survey_experience GROUP BY complaint_category ORDER BY csat_pct",
+  "new_ok": true,
+  "interpreted_as": "Average CSAT, complaint category = billing_payment",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Average CSAT: 2.71 (1 to 5).",
+  "reference_first_row": [
+   "2.7060702875399361"
+  ]
+ },
+ {
+  "n": 14,
+  "question": "Which category of products is complained about most?",
+  "kind": "either",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT complaint_category, COUNT(*) AS complaints FROM analytics.v_ticket_service GROUP BY complaint_category ORDER BY complaints DESC",
+  "new_ok": true,
+  "interpreted_as": "Share of reviews with 1 or 2 stars by product category, highest first",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "50 categories shown. Highest share of reviews with 1 or 2 stars: fashion_male_clothing at 26.1%. Lowest: signaling_and_security at 11.6%. Groups with fewer than 30 rows are left out so small samples do not top the list. 1,448 reviews with no recorded category left out.",
+  "reference_first_row": [
+   "fashion_male_clothing",
+   "0.26126126126126126126"
+  ]
+ },
+ {
+  "n": 15,
+  "question": "Revenue by state please",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT customer_state, SUM(payment_total_brl) AS revenue FROM analytics.v_order_context GROUP BY customer_state ORDER BY revenue DESC",
+  "new_ok": true,
+  "interpreted_as": "Total payments by state",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "27 states shown. Highest total payments: SP at 5,998,226.96 BRL. Lowest: RR at 10,064.62 BRL. Groups with fewer than 30 rows are left out so small samples do not top the list.",
+  "reference_first_row": [
+   "SP",
+   "5998226.96"
+  ]
+ },
+ {
+  "n": 16,
+  "question": "How many high priority tickets are still open?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT COUNT(*) AS open_tickets, COUNT(CASE WHEN status = 'open' THEN ticket_id END) FROM analytics.v_ticket_service WHERE priority = 'high'",
+  "new_ok": true,
+  "interpreted_as": "Tickets still open or in progress, priority = high",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Tickets still open or in progress: 153.",
+  "reference_first_row": [
+   "153"
+  ]
+ },
+ {
+  "n": 17,
+  "question": "Is email slower than phone?",
+  "kind": "set",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT channel, AVG(CASE WHEN channel = 'phone' THEN response_target_hours ELSE NULL END) AS phone_response_time, AVG(CASE WHEN channel = 'email' THEN response_target_hours ELSE NULL END) AS email_response_time FROM analytics.v_ticket_service GROUP BY channel",
+  "new_ok": true,
+  "interpreted_as": null,
+  "method": "free-form (Llama wrote the SQL)",
+  "new_declined": false,
+  "summary": "Based on the results, it appears that email responses are significantly slower than phone responses, with an average response time of 26.52 hours compared to 0.88 hours for phone responses. This suggests that phone responses are being handled more efficiently than email responses. Hypothesis: This may be due to the nature of the communication channels, with phone calls potentially being more suitable for real-time conversations.",
+  "reference_first_row": [
+   "email",
+   "1"
+  ]
+ },
+ {
+  "n": 18,
+  "question": "Average stars for furniture",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(review_score), 2) AS average_score FROM analytics.v_review_experience WHERE delivery_outcome = 'late'",
+  "new_ok": true,
+  "interpreted_as": "Average review score, product category = categories containing 'furniture'",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Average review score: 3.95\u2605 (1 to 5).",
+  "reference_first_row": [
+   "3.9510907811400422"
+  ]
+ },
+ {
+  "n": 19,
+  "question": "How many customers left a 1-star review?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT COUNT(*) FROM analytics.v_review_experience WHERE review_score = 1",
+  "new_ok": true,
+  "interpreted_as": "Reviews, review score = 1\u2605",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Reviews: 11,424.",
+  "reference_first_row": [
+   "11424"
+  ]
+ },
+ {
+  "n": 20,
+  "question": "What's the exchange rate for BRL?",
+  "kind": "decline",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(CAST(CASE WHEN delivery_outcome = 'late' THEN review_score * 2 ELSE review_score END AS REAL)), 2) AS average_score, COUNT(*) AS reviews FROM analytics.v_review_experience",
+  "new_ok": true,
+  "interpreted_as": null,
+  "method": null,
+  "new_declined": true,
+  "summary": "The approved data cannot answer this: 'exchange rate' is not in the approved customer-experience views",
+  "reference_first_row": null
+ },
+ {
+  "n": 21,
+  "question": "review scores by state",
+  "kind": "set",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT customer_state, COUNT(DISTINCT review_id) AS review_count, AVG(review_score) AS average_score, SUM(CASE WHEN is_negative THEN 1 ELSE 0 END) AS negative_reviews FROM analytics.v_review_experience GROUP BY customer_state",
+  "new_ok": true,
+  "interpreted_as": "Average review score by state",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "27 states shown. Highest average review score: AP at 4.19\u2605 (1 to 5). Lowest: RR at 3.61\u2605 (1 to 5). Groups with fewer than 30 rows are left out so small samples do not top the list.",
+  "reference_first_row": [
+   "AC",
+   "4.0493827160493827"
+  ]
+ },
+ {
+  "n": 22,
+  "question": "worst states for late delivery",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT customer_state, COUNT(*) AS late_deliveries FROM analytics.v_order_context WHERE delivery_outcome = 'late' GROUP BY customer_state ORDER BY late_deliveries DESC",
+  "new_ok": true,
+  "interpreted_as": "Share of delivered orders that arrived late by state, highest first",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "27 states shown. Highest share of delivered orders that arrived late: AL at 21.4%. Lowest: AM at 2.8%. Groups with fewer than 30 rows are left out so small samples do not top the list.",
+  "reference_first_row": [
+   "AL",
+   "21.4"
+  ]
+ },
+ {
+  "n": 23,
+  "question": "late %",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT ROUND(AVG(CASE WHEN delivery_outcome = 'late' THEN review_score END), 2) AS average_score, COUNT(*) AS reviews FROM analytics.v_review_experience",
+  "new_ok": true,
+  "interpreted_as": "Share of delivered orders that arrived late",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Share of delivered orders that arrived late: 6.8%.",
+  "reference_first_row": [
+   "6.8"
+  ]
+ },
+ {
+  "n": 24,
+  "question": "How many 1 review score orders are there in SP?",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": true,
+  "old_sql": "SELECT COUNT(*) FROM analytics.v_review_experience WHERE review_score = 1 AND customer_state = 'SP'",
+  "new_ok": true,
+  "interpreted_as": "Reviews, state = SP, review score = 1\u2605",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Reviews: 4,054.",
+  "reference_first_row": [
+   "4054"
+  ]
+ },
+ {
+  "n": 25,
+  "question": "What is the lowest rated state and what is their share of 1 review score compared to the rest?",
+  "kind": "top",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": "SELECT customer_state, ROUND(100.0 * COUNT(*) FILTER (WHERE review_score = 1) / COUNT(*), 1) AS one_star_pct FROM analytics.v_review_experience GROUP BY customer_state ORDER BY one_star_pct LIMIT 1",
+  "new_ok": true,
+  "interpreted_as": "Average review score by state, lowest first, with share of 1-star reviews",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "27 states shown. Highest average review score: AP at 4.19\u2605 (1 to 5). Lowest: RR at 3.61\u2605 (1 to 5). Share of 1-star reviews: AP 4.5%, RR 19.6%. Groups with fewer than 30 rows are left out so small samples do not top the list.",
+  "reference_first_row": [
+   "RR",
+   "3.6086956521739130"
+  ]
+ },
+ {
+  "n": 26,
+  "question": "whats our sla like",
+  "kind": "value",
+  "routed_to": "data",
+  "old_ok": false,
+  "old_sql": null,
+  "new_ok": true,
+  "interpreted_as": "Share of first replies within target",
+  "method": "semantic layer",
+  "new_declined": false,
+  "summary": "Share of first replies within target: 13.4%.",
+  "reference_first_row": [
+   "13.4"
+  ]
+ }
+]

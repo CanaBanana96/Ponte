@@ -1,0 +1,9 @@
+{
+  "raw_csv_bytes_match_official_archive": true,
+  "synthetic_rerun_identical": true,
+  "survey_ticket_links_and_dates": true,
+  "event_ticket_links": true,
+  "conversation_order_and_message_consistency": true,
+  "all_six_categories_present": true,
+  "all_nine_service_target_combinations_present": true
+}

@@ -1,0 +1,22 @@
+{
+  "agents": 20,
+  "as_of": "2018-10-17 17:30:18",
+  "complaint_categories": [
+    "delivery_delay",
+    "damaged_incorrect_item",
+    "missing_item",
+    "billing_payment",
+    "refund_return",
+    "other"
+  ],
+  "eligibility": "Delivered public orders purchased at least 30 days before the public data-as-of timestamp.",
+  "generator_sha256": "083bbe3d346ed7efc0a6d3a45a27bd8f26ce0c20031583d8c500c22e735f599b",
+  "policies": 12,
+  "public_orders_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+  "seed": 42,
+  "simulation": "Category, channel and priority are random; response/resolution durations are random. Survey scores have a noisy duration-dependent adjustment. No real-world support behavior is asserted.",
+  "surveys": 2000,
+  "template_families": 12,
+  "tickets": 3000,
+  "version": 1
+}

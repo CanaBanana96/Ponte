@@ -1,0 +1,24 @@
+{
+  "agents": 20,
+  "as_of": "2018-10-17 17:30:18",
+  "based_on": "v1 ticket, event, survey, agent, target and policy records",
+  "change": "Customer first messages and agent replies rewritten with varied wording; all other values match v1.",
+  "complaint_categories": [
+    "delivery_delay",
+    "damaged_incorrect_item",
+    "missing_item",
+    "billing_payment",
+    "refund_return",
+    "other"
+  ],
+  "complaint_phrasings_per_category": 16,
+  "generator_sha256": "829a368f1057851e637ffa91ddb2e4cc6102cc7cf3efc727b4d58a23c9192faf",
+  "policies": 12,
+  "public_orders_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+  "seed": 42,
+  "surveys": 2000,
+  "template_family_id": "complaint phrasing group, e.g. dd-c07; hold these out to test on unseen wording",
+  "text_seed": 4242,
+  "tickets": 3000,
+  "version": 2
+}
