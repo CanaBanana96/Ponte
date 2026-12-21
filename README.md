@@ -1,4 +1,20 @@
-# Customer Experience and Sentiment Analytics Platform
+# Ponte: Customer Experience Analytics Platform
+
+A solo data engineering project: a Python ETL that integrates 462,872 MySQL rows, 102,236 MongoDB documents and CSV files into a PostgreSQL star schema (4 fact, 8 dimension tables), with an analytics app on top.
+
+**Data engineering highlights**
+
+- Incremental, all-or-nothing loads: watermarks and file hashes pull only changed data, upserts block duplicates, failed runs roll back.
+- 8 data-quality rules; bad records go to a quarantine table with a rule ID and reason.
+- Every run reconciles source to warehouse: extracted = accepted + quarantined + skipped.
+- A local Llama assistant writes SQL, validates it and runs it only on a read-only account.
+- 30 of 30 automated tests pass ([test report](evidence/test_report.md)).
+
+Stack: Python · MySQL · MongoDB · PostgreSQL · FastAPI · React · Ollama · pytest
+
+---
+
+## Course write-up: Customer Experience and Sentiment Analytics Platform
 
 Asher Greatorex · BUAN 6393 · Individual capstone, assigned theme 4
 
